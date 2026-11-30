@@ -163,7 +163,8 @@
     "מסתור כביסה מידות ותקן",
     "תריס חשמלי לממ\"ד",
     "רפפות אלומיניום",
-    "פרגולת אלומיניום צפה"
+    "פרגולת אלומיניום צפה",
+    "חלון אלומיניום פינתי"
   ],
   "history": [
     {
@@ -1149,6 +1150,12 @@
       "slug": "prgvlt-alvmynyvm-tsph",
       "category": "use-cases",
       "publishedAt": "2026-11-26T04:27:22.729Z"
+    },
+    {
+      "keyword": "חלון אלומיניום פינתי",
+      "slug": "chlvn-alvmynyvm-pynty",
+      "category": "use-cases",
+      "publishedAt": "2026-11-30T04:27:29.226Z"
     }
   ],
   "cityCursor": {
@@ -1158,7 +1165,7 @@
     "pergolas": 24,
     "railings": 8,
     "fences": 8,
-    "windows": 8,
+    "windows": 16,
     "showers": 8,
     "laundry": 8,
     "shutters": 8
